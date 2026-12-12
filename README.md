@@ -2,6 +2,18 @@
 
 Proyecto final que genera contraseñas seguras, evalúa su fortaleza,
 guarda el historial y lo guarda en un archivo.
+## Integrante
+- Shirley Johanna Molina Valencia
+- Carrera: Ingeniería en Sistemas
+- Materia: Lógica de Programación
+- Docente: Lilian Aman Marlene Ramos
+- Universidad Internacional del Ecuador - UIDE
+
+## Fecha
+12 de diciembre de 2026
+
+## Objetivo del sistema
+Desarrollar un sistema funcional que genere contraseñas seguras y personalizadas para proteger la información personal de los usuarios.
 
 ## ¿Qué hace?
 
