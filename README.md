@@ -31,3 +31,15 @@ según su largo, si tiene mayúsculas, minúsculas, números y símbolos.
 - `generador.py`: Código principal del proyecto
 - `historial.txt`: Archivo donde se guardan las contraseñas generadas
 - `README.md`: Descripción del proyecto
+
+- ##  Versión con Ventanita (Tkinter)
+
+También hice una versión con interfaz gráfica usando Tkinter.
+
+Archivo: `generador_tkinter.py`
+
+En esta versión puedes:
+- Elegir el nivel de seguridad con botones
+- Elegir cuántos caracteres quieres
+- Copiar tu contraseña con un botón
+- Ver tu contraseña en una ventanita, sin usar la consola
